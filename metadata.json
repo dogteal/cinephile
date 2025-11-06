@@ -1,0 +1,5 @@
+{
+  "name": "Cinephile: IMDb Movie Recommender",
+  "description": "A conversational AI that helps you find the perfect movie to watch. It asks about your mood and preferences, then provides smart recommendations based on verified IMDb data (7.0+ rating and well-reviewed).",
+  "requestFramePermissions": []
+}
